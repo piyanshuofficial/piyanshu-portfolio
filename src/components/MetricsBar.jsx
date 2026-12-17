@@ -1,11 +1,11 @@
 import styles from "./MetricsBar.module.css";
 
 const metrics = [
-  { value: "Rs.24 Cr+", label: "ARR Built & Managed" },
-  { value: "800+", label: "Enterprise Deployments" },
-  { value: "13,144", label: "Lines in FRD (SpectraOne)" },
-  { value: "40+", label: "APIs Built (Claude Code)" },
+  { value: "25% to 82%", label: "Mismatches Caught Before Go-Live" },
+  { value: "110 to 75 min", label: "Provisioning Time per Site" },
+  { value: "47%", label: "Queries Resolved Without a Ticket" },
   { value: "4", label: "Products Launched 0→1" },
+  { value: "Rs.24 Cr+", label: "ARR Built & Managed" },
 ];
 
 // Duplicate for seamless marquee loop

@@ -9,15 +9,16 @@ export default function Contact() {
 
         <div className={styles.content}>
           <p className={styles.para}>
-            I'm a Senior Product Manager with ~10 years in B2B product, currently
-            exploring roles in AI, agentic systems, and data platforms.
+            I'm a Senior Product Manager with 10+ years of experience, 7+ of them in
+            product. I'm available immediately and open to remote product and
+            delivery roles on AI agents and B2B platforms.
           </p>
 
           <p className={styles.para}>
-            I specialize in complex, integration-heavy products — from platform
-            architecture and API design to go-to-market and commercial execution.
-            If you're building something ambitious and need a PM who can go deep
-            technically and commercially, let's connect.
+            I specialize in complex, integration-heavy products, from discovery
+            and API design to rollout and measuring results. If you need a PM who
+            can talk to customers, go deep with engineers and get the product
+            shipped, let's connect.
           </p>
 
           <div className={styles.ctaRow}>

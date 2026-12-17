@@ -21,15 +21,15 @@ export default function Hero() {
           <div className={styles.textCol}>
             <h1 className={styles.headline}>
               <span className={styles.headlineMain}>Senior Product Manager</span>
-              <span className={styles.headlineSub}>Builder. Platform Thinker. AI-Native.</span>
+              <span className={styles.headlineSub}>Discovery. Prototypes. Delivery.</span>
             </h1>
 
             <p className={styles.subheadline}>
-              ~10 years in B2B product&nbsp;&nbsp;|&nbsp;&nbsp;Rs.24 Cr+ ARR across 800+ enterprise deployments&nbsp;&nbsp;|&nbsp;&nbsp; From 13,000-line specs to production backends -I build what I define
+              AI agents with guardrails and human approval&nbsp;&nbsp;|&nbsp;&nbsp;B2B platforms&nbsp;&nbsp;|&nbsp;&nbsp;Rs.24 Cr+ ARR across 800+ enterprise deployments
             </p>
 
             <p className={styles.description}>
-              I build products that work — from 13,000-line functional specs to production backends built with Claude Code. Currently exploring Senior PM opportunities in AI, agentic systems, and data platforms.
+              Senior Product Manager with 10+ years of experience, 7+ of them in product. I've owned AI features and B2B platforms from discovery to launch, and I prototype with Claude Code and Cursor. Based in Noida and available immediately.
             </p>
 
             <div className={styles.ctaRow}>
@@ -51,17 +51,20 @@ export default function Hero() {
   name: "Piyanshu Agrawal",
   role: "Senior Product Manager",
   location: "Noida, India",
-  company: "Shyam Spectra Pvt. Ltd.",
-  experience: "~10 years",
+  experience: "10+ years, 7+ in product",
+  previously: "Shyam Spectra Pvt. Ltd.",
+  dates: "May 2018 to November 2026",
+  availability: "Immediate",
   arr: "Rs.24 Cr+",
   deployments: "800+",
-  tools: ["Claude Code", "Cursor", "React", "SQL"],
-  superpower: "I write specs AND ship code"
+  focus: ["AI agents", "B2B platforms", "Delivery"],
+  tools: ["Claude Code", "Cursor", "Jira", "Figma", "SQL"],
+  superpower: "I write specs AND prototype them"
 };`}</pre>
             </div>
           </div>
 
-          {/* Right column — photo (desktop only) */}
+          {/* Right column: photo (desktop only) */}
           <div className={styles.photoCol}>
             <div className={styles.photoHalo}>
               <PhotoCircle photoError={photoError} setPhotoError={setPhotoError} size={280} />
@@ -89,7 +92,7 @@ function PhotoCircle({ photoError, setPhotoError, size }) {
   return (
     <div className={styles.photoFrame} style={{ width: size, height: size }}>
       <Image
-        src="/photo.jpg" /* Photo served from /public/photo.jpg — replace with your actual photo. Accepted formats: .jpg or .png. Recommended: min 400x400px, square crop */
+        src="/photo.jpg" /* Photo served from /public/photo.jpg; replace with your actual photo. Accepted formats: .jpg or .png. Recommended: min 400x400px, square crop */
         alt="Piyanshu Agrawal"
         width={size}
         height={size}

@@ -16,13 +16,13 @@ const dmMono = DM_Mono({
 });
 
 export const metadata = {
-  title: "Piyanshu Agrawal — Senior Product Manager",
+  title: "Piyanshu Agrawal | Senior Product Manager",
   description:
-    "Senior Product Manager with ~10 years in B2B product. Rs.24 Cr+ ARR across 800+ enterprise deployments. Builder of platforms, writer of specs, occasional backend engineer.",
+    "Senior Product Manager with 10+ years of experience, 7+ of them in product. I've owned AI features and B2B platforms from discovery to launch, and I prototype with Claude Code and Cursor. Based in Noida and available immediately.",
   openGraph: {
-    title: "Piyanshu Agrawal — Senior Product Manager",
+    title: "Piyanshu Agrawal | Senior Product Manager",
     description:
-      "Senior PM with ~10 years in B2B product. Built SpectraOne: 13,144-line FRD, 40+ APIs, 87,982-line React frontend.",
+      "Senior Product Manager with 10+ years of experience, 7+ of them in product. I've owned AI features and B2B platforms from discovery to launch, and I prototype with Claude Code and Cursor. Based in Noida and available immediately.",
     type: "website",
   },
 };

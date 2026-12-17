@@ -1,12 +1,16 @@
 import styles from "./PortfolioCard.module.css";
 
 export default function PortfolioCard({ tag, title, description, stats, href }) {
+  // Projects without a demo render as a plain card, not a link
+  const Card = href ? "a" : "div";
+  const linkProps = href
+    ? { href, target: "_blank", rel: "noopener noreferrer" }
+    : {};
+
   return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={styles.card}
+    <Card
+      {...linkProps}
+      className={href ? styles.card : `${styles.card} ${styles.noLink}`}
     >
       <div className={styles.top}>
         <span className={styles.tag}>{tag}</span>
@@ -25,11 +29,16 @@ export default function PortfolioCard({ tag, title, description, stats, href }) 
         ))}
       </div>
 
-      <div className={styles.footer}>
-        <span className={styles.viewLink}>
-          View Live <span className={styles.arrow}>→</span>
-        </span>
-      </div>
-    </a>
+      {href && (
+        <div className={styles.footer}>
+          <span className={styles.demoNote}>
+            UI prototype with sample data, not the production product
+          </span>
+          <span className={styles.viewLink}>
+            View Prototype <span className={styles.arrow}>→</span>
+          </span>
+        </div>
+      )}
+    </Card>
   );
 }

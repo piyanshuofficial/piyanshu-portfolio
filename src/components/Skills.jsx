@@ -1,29 +1,28 @@
 import styles from "./Skills.module.css";
 
 const productSkills = [
-  "0 to 1 Product Launches",
+  "Product Discovery & Requirements",
+  "AI Guardrails & Human Approval",
+  "Functional Requirements Specification",
+  "Rapid Prototyping",
+  "Cross-functional Delivery Leadership",
+  "Rollout & Success Metrics",
   "Platform & API Product Management",
   "Integration-Heavy Systems",
-  "Data & Reporting Infrastructure",
-  "B2B Go-to-Market Strategy",
-  "Pricing Architecture & Financial Modelling",
-  "Functional Requirements Specification",
+  "0 to 1 Product Launches",
   "RBAC & Permission System Design",
+  "Data & Reporting Infrastructure",
   "Vendor Evaluation & Contract Negotiation",
-  "Cross-functional Delivery Leadership",
 ];
 
 const technicalTools = [
-  "Claude Code (production AI-assisted development)",
-  "Cursor",
-  "React / JavaScript (specification & direction)",
+  "Claude Code (prototyping)",
+  "Cursor (prototyping)",
   "REST API Design & Documentation",
-  "JWT / OAuth2 / RBAC Architecture",
-  "SQL (working knowledge)",
   "Jira / Confluence",
+  "SQL (working knowledge)",
   "Figma",
-  "Amplitude / Mixpanel (product analytics)",
-  "Postman (API testing & validation)",
+  "React / JavaScript (specification & direction)",
 ];
 
 export default function Skills() {
@@ -60,7 +59,7 @@ export default function Skills() {
 
         <p className={styles.note}>
           // I write specs engineers can build from, design APIs before a line of code is
-          written, and occasionally build the thing myself when the situation demands it.
+          written, and prototype with Claude Code and Cursor.
         </p>
       </div>
     </section>
